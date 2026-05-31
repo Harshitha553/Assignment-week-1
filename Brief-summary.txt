@@ -1,0 +1,45 @@
+Brief Summary
+
+Dataset Used: tshirts.csv from the Shopping Dataset
+
+Data Cleaning and Preprocessing Tasks Performed:
+
+1.Loaded the tshirts.csv dataset into a Pandas DataFrame.
+
+2.Explored the dataset using:
+head()
+tail()
+shape
+columns
+dtypes
+info()
+describe()
+
+3.Identified missing values using:
+isnull()
+isnull().sum()
+
+4.Handled missing values by:
+Dropping the videos column.
+Filling missing values in:
+discount
+what_customers_said
+seller_name
+seller_information
+variations
+
+5.Performed basic data operations:
+-> Filtered products with rating greater than 4.
+-> Selected important columns such as product_id, title, and rating.
+
+6.Checked and removed duplicate records using drop_duplicates().
+
+7.Created a new feature called discount_amount using:
+    discount_amount = initial_price * discount / 100
+
+8.Saved the cleaned dataset as cleaned_tshirts.csv.
+
+Conclusion:
+
+The dataset was successfully cleaned by handling missing values, removing an unnecessary column, checking duplicates, filtering records, and
+creating a derived feature (discount_amount).The cleaned dataset is now ready for further analysis and visualization.
